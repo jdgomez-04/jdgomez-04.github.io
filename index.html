@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Julian Gomez GIS portfolio</title>
+<meta name="description" content="Julian Gomez: GIS and remote sensing portfolio. ArcGIS Pro, Python/ArcPy, Field Maps, ENVI, RTK GNSS. Texas A&amp;M GIST, May 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--denim:#4d6b8c;--denim2:#3e5875;--mustard:#e2a72a;--rust:#b4482a;--brown:#33231a;--bone:#f3ede1;--tan:#c9b9a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--denim);color:var(--bone);font:17px/1.6 Karla,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;margin:0;line-height:1.04}
+a{color:inherit}img{max-width:100%;height:auto;display:block}
+a:focus-visible{outline:3px solid var(--mustard);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:9;background:var(--brown);color:var(--bone);padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:22px;min-height:56px;flex-wrap:wrap}
+nav b{font:20px "Alfa Slab One";margin-right:auto;color:var(--mustard)}
+nav a{text-decoration:none;font-weight:600;padding:8px 0}nav a:hover{color:var(--mustard)}
+.hero{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+h1{font-size:clamp(56px,8vw,104px);line-height:.95}
+.tag{font-size:22px;margin:20px 0 0;max-width:30ch}
+.meta{margin:14px 0 0;color:#dbe4ee}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--mustard);color:var(--brown)}
+.btn.ghost{background:transparent;border:2px solid var(--bone);color:var(--bone)}
+.sticker{width:128px;height:128px;border-radius:50%;background:var(--rust);color:var(--bone);display:grid;place-items:center;text-align:center;font-weight:600;font-size:14px;line-height:1.25;padding:16px;transform:rotate(-10deg);margin-top:26px;box-shadow:0 0 0 4px var(--denim),0 0 0 6px var(--rust)}
+.sl{position:relative}
+.disc{position:absolute;right:-22%;top:12%;width:76%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--mustard) 0 14%,#151110 14.5% 15.5%,transparent 16%),repeating-radial-gradient(#151110 0 2px,#2a2322 2px 4px)}
+.sleeve{position:relative;aspect-ratio:1;background:var(--mustard);box-shadow:14px 14px 0 var(--brown);overflow:hidden}
+.sleeve img{position:absolute;left:8%;top:8%;width:84%;border:6px solid var(--bone);box-shadow:0 6px 0 var(--brown)}
+.stripes{position:absolute;left:0;right:0;top:60%;height:16%;background:linear-gradient(var(--rust) 0 33%,var(--brown) 33% 66%,var(--bone) 66%)}
+.sleeve h2{position:absolute;left:8%;right:8%;bottom:5%;font-size:clamp(24px,3vw,40px);color:var(--brown)}
+.tracklist{background:var(--bone);color:var(--brown);padding:clamp(36px,5vw,64px) max(5vw,16px)}
+.tracklist .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
+.tracklist h3{font-size:30px;color:var(--rust);margin-bottom:10px}
+.tracklist ol{list-style:none;margin:0;padding:0}
+.tracklist li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--tan);padding:9px 0}
+.tracklist a{text-decoration:none;font-weight:600}.tracklist a:hover{color:var(--rust)}
+.tracklist li span{display:inline-block;width:2.6em;color:var(--rust);font-family:"Alfa Slab One"}
+.tracklist em{font-style:normal;color:#7a6552}
+.track{padding:clamp(44px,6vw,88px) max(5vw,16px)}
+.bone{background:var(--bone);color:var(--brown)}.denim{background:var(--denim);color:var(--bone)}.mustard{background:var(--mustard);color:var(--brown)}
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,56px);margin-bottom:32px}
+.num{display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--rust);color:var(--bone);font:24px "Alfa Slab One";margin-bottom:14px}
+.num.sm{width:44px;height:44px;font-size:17px;margin-bottom:10px}
+.kick{font-weight:600;margin:0 0 8px;opacity:.85}
+h2{font-size:clamp(34px,4.4vw,54px)}
+.intro{font-size:19px;margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:14px;margin-top:24px}
+.stats b{display:block;font:34px/1 "Alfa Slab One";color:var(--rust)}
+.denim .stats b{color:var(--mustard)}.mustard .stats b{color:var(--rust)}
+.stats small{font-size:15px}
+ul.did{margin:0;padding-left:20px}ul.did li{margin-bottom:8px}
+.pers{margin:14px 0 0;font-style:italic}.pers b{font-style:normal}
+.more{display:inline-block;margin-top:14px;font-weight:600;text-underline-offset:4px}
+.grid{display:grid;gap:22px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.wide{grid-column:1/-1}
+.frame{margin:0;background:var(--bone);padding:10px;box-shadow:8px 8px 0 var(--brown);color:var(--brown)}
+.frame figcaption{font-size:15px;padding-top:8px}
+.slot{border:3px dashed currentColor;border-radius:14px;min-height:200px;display:grid;place-items:center;text-align:center;padding:18px;font-size:15px;opacity:.85}
+.slot b{display:block;font:20px "Alfa Slab One";margin-bottom:4px}
+.course{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.course article{background:var(--bone);color:var(--brown);padding:20px;box-shadow:8px 8px 0 var(--brown)}
+.course h3{font-size:22px;margin-bottom:6px}.course p{margin:0;font-size:16px}.course .kick{color:var(--rust);margin-bottom:6px}
+.liner{background:var(--brown);color:var(--bone);padding:clamp(44px,6vw,80px) max(5vw,16px)}
+.liner .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
+.liner h2{color:var(--mustard)}.liner p{margin:0 0 14px}.liner b{color:var(--mustard)}
+footer{background:var(--rust);color:var(--bone);padding:clamp(40px,5vw,72px) max(5vw,16px)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end}
+footer ul{list-style:none;margin:0;padding:0;font-size:20px;font-weight:600}footer li{padding:4px 0}
+footer small{display:block;margin-top:24px;opacity:.8}
+@media(max-width:900px){.hero .wrap,.head,.tracklist .wrap,.liner .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}.course{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:minmax(0,1fr)}.disc{display:none}}
+@media(max-width:560px){.course,.g2{grid-template-columns:minmax(0,1fr)}nav .lk{display:none}}
+</style></head><body>
+<nav><div class="wrap"><b>Julian Gomez</b><a class="lk" href="#tracks">Projects</a><a class="lk" href="#coursework">Coursework</a><a class="lk" href="#liner">Skills</a><a href="#contact">Contact</a></div></nav>
+<header class="hero"><div class="wrap">
+<div><h1>Julian Gomez</h1><p class="tag">I build geodatabases, field data apps and spatial models, and I classify imagery.</p>
+<p class="meta">B.S. Geographic Information Science &amp; Technology, Texas A&amp;M, May 2027. Former GIS intern, Travis County.</p>
+<div class="btns"><a class="btn" href="#tracks">See the work</a><a class="btn ghost" href="https://www.linkedin.com/in/julian-d-gomez">LinkedIn</a><a class="btn ghost" href="https://github.com/jdgomez-04">GitHub</a></div>
+<div class="sticker">Open to GIS roles from May 2027</div></div>
+<div class="sl"><div class="disc" aria-hidden="true"></div><div class="sleeve"><img src="img/dc-score-map.jpg" width="1800" height="982" alt="US counties shaded by suitability for large data centers; red counties already have one"><div class="stripes"></div><h2>Where the data centers go</h2></div></div>
+</div></header>
+<section class="tracklist" id="tracks"><div class="wrap"><div><h3>Side A: projects</h3><ol><li><a href="#datacenters"><span>A1</span>Data center siting</a><em>2026</em></li><li><a href="#travis"><span>A2</span>Travis County Contract Viewer</a><em>2026</em></li><li><a href="#remote-sensing"><span>A3</span>Oil in marsh and water</a><em>2026</em></li><li><a href="#arcpy"><span>A4</span>ArcPy raster workflows</a><em>2026</em></li></ol></div><div><h3>Side B: coursework</h3><ol><li><a href="#coursework"><span>B1</span>Misplaced bike survey</a><em>2025</em></li><li><a href="#coursework"><span>B2</span>RTK topo survey and drone mapping</a><em>2025</em></li><li><a href="#coursework"><span>B3</span>Industry and unemployment StoryMap</a><em>2026</em></li><li><a href="#coursework"><span>B4</span>Obesity and recreation web map</a><em>2026</em></li><li><a href="#coursework"><span>B5</span>Injection wells and earthquakes</a><em>2026</em></li><li><a href="#coursework"><span>B6</span>Geodatabases in SQL Server</a><em>2026</em></li></ol></div></div></section>
+
+<section class="track denim" id="datacenters"><div class="wrap">
+<div class="head"><div><span class="num">A1</span><p class="kick">Team lead, GIS Programming (GEOG 392), Fall 2026</p><h2>Where will the next US data centers go?</h2><div class="stats"><div><b>1,454</b><small>facilities mapped</small></div><div><b>3,108</b><small>counties scored</small></div><div><b>0.89</b><small>held-out ROC-AUC</small></div></div></div>
+<div><p class="intro">I led an 8-person team that built a county database of every mapped US data center and the factors that might explain where they sit, then modeled which factors matter and scored every county in the lower 48.</p><ul class="did"><li>Joined 11 national sources by county FIPS (EIA, WRI Aqueduct, USDA, FHFA, FEMA National Risk Index, NOAA, PeeringDB and more) into a 3,220 × 84 master table, screened with Spearman correlation and VIF down to 35 factors.</li><li>Fit logistic regression and gradient boosting, tested by holding out one census division at a time. Spatial ROC-AUC was about 0.89 for any data center and 0.78 for large ones.</li><li>Population density and urban structure carried most of the weight; grid access led the physical siting factors.</li><li>Shipped it as an ArcGIS Pro Python toolbox (.pyt) and a standalone Python package with 16 tests, plus the maps, report and presentation.</li></ul><p class="pers"><b>Tools:</b> Python, GeoPandas, scikit-learn, ArcPy, ArcGIS Pro, pytest</p><a class="more" href="https://github.com/jdgomez-04/GEOG392_FinalProject">Code and report on GitHub</a></div></div>
+<div class="grid g2"><figure class="frame"><img src="img/dc-facilities.jpg" width="1600" height="930" loading="lazy" alt="Map of 1,454 US data center facilities across 283 counties"><figcaption>Every mapped facility, from the PNNL IM3 Data Center Atlas.</figcaption></figure><figure class="frame"><img src="img/dc-weights.jpg" width="1400" height="800" loading="lazy" alt="Bar chart of factor group weights; people and urban structure is 82.8 percent"><figcaption>What drives the large-facility model: urban structure dominates.</figcaption></figure><figure class="frame wide"><img src="img/dc-modes.jpg" width="2000" height="629" loading="lazy" alt="Three county maps comparing suitability under three weighting modes"><figcaption>The toolbox lets a user re-weight the score. Red marks each mode&#x27;s top 25 counties.</figcaption></figure><figure class="frame wide"><img src="img/dc-models.jpg" width="1600" height="640" loading="lazy" alt="Dot plot of ROC-AUC on held-out census divisions for two models and three factor sets"><figcaption>Accuracy on census divisions the model never saw.</figcaption></figure></div>
+</div></section>
+<section class="track bone" id="travis"><div class="wrap">
+<div class="head"><div><span class="num">A2</span><p class="kick">Operational Sustainability Intern, Travis County TNR, Austin, Summer 2026</p><h2>A contract viewer for the county&#x27;s waste program</h2><div class="stats"><div><b>80+</b><small>county facilities</small></div><div><b>300+</b><small>waste containers</small></div><div><b>13</b><small>waste streams</small></div></div></div>
+<div><p class="intro">The county tracked its waste contracts in documents and spreadsheets. I built one place to see all of it: a relational geodatabase, a field app and a web app.</p><ul class="did"><li>Designed the geodatabase from scratch: 80+ facilities, 300+ containers, 40+ points of contact, 5+ vendor contracts and 13 waste streams, all related.</li><li>Set up ArcGIS Field Maps so staff could inspect, collect and edit every asset in the field, and an Experience Builder web app for the office.</li><li>Wrote Arcade expressions for labels, attribute formatting and pop-up logic, which cut manual data entry errors.</li><li>Presented progress to department leadership every two weeks, met with the county GIS team on improvements, and wrote the documentation to hand the project off.</li></ul><p class="pers"><b>Tools:</b> ArcGIS Online, Field Maps, Experience Builder, Arcade, Geodatabase design</p></div></div>
+<div class="grid g3"><figure class="frame wide"><img src="img/tc-contract-viewer.jpg" width="1800" height="899" loading="lazy" alt="Contract Viewer web app: facility list beside a map of downtown Austin county buildings"><figcaption>The Contract Viewer web app, built in Experience Builder.</figcaption></figure><figure class="frame"><img src="img/tc-downtown-map.jpg" width="750" height="845" loading="lazy" alt="Field Maps view of downtown county buildings with container symbols"><figcaption>The same data in Field Maps.</figcaption></figure><figure class="frame"><img src="img/tc-waste-streams.jpg" width="750" height="1292" loading="lazy" alt="Field Maps collect menu listing waste container types"><figcaption>Collecting a container by waste stream.</figcaption></figure><figure class="frame"><img src="img/tc-courthouse-popup.jpg" width="690" height="1044" loading="lazy" alt="Arcade-driven pop-up for the county courthouse"><figcaption>An Arcade-built pop-up with access and field notes.</figcaption></figure><div class="slot wide"><div><b>Slot: Data model diagram</b>An ER diagram or Catalog screenshot of the geodatabase. Save as img/tc-data-model.jpg.</div></div></div>
+</div></section>
+<section class="track mustard" id="remote-sensing"><div class="wrap">
+<div class="head"><div><span class="num">A3</span><p class="kick">Remote Sensing (GEOG 361), ENVI and ArcGIS Pro, Fall 2026</p><h2>Finding oil in marsh and water from imagery</h2></div>
+<div><p class="intro">Two labs on the same problem: spotting oil damage in coastal imagery.</p><ul class="did"><li>Built true and false color composites, broad-band NDVI and narrow-band red-edge NDVI, then set thresholds from each histogram. About 20% of pixels along heavily oiled shorelines had NDVI below 0.4, against 3 to 4% along shorelines with little or no oil.</li><li>Ran unsupervised ISODATA classification (five trials) and a supervised maximum likelihood classification from training ROIs, and checked uncertain pixels with reject fraction maps.</li><li>Earlier labs covered georeferencing with ground control points (RMSE), RPC orthorectification of OrbView imagery against NAIP and a DEM, thermal infrared and RADARSAT radar.</li></ul><p class="pers"><b>Tools:</b> ENVI 6.2, NDVI, Red-edge NDVI, ISODATA, Maximum likelihood, Orthorectification</p></div></div>
+<div class="grid g2"><figure class="frame"><img src="img/rs-mlc.jpg" width="1400" height="1082" loading="lazy" alt="Supervised maximum likelihood classification separating oiled water, turbid water, clear water, cloud and land"><figcaption>Supervised classification: oiled water, turbid and clear water, cloud and land.</figcaption></figure><figure class="frame"><img src="img/rs-isodata.jpg" width="1400" height="1082" loading="lazy" alt="ISODATA unsupervised classification of the same coastal scene"><figcaption>ISODATA unsupervised classification of the same scene.</figcaption></figure><figure class="frame"><img src="img/rs-composites.jpg" width="1400" height="888" loading="lazy" alt="True and false color composites of marsh islands"><figcaption>True and false color composites of the marsh, with ground reference shorelines.</figcaption></figure><figure class="frame"><img src="img/rs-spectra.jpg" width="1200" height="671" loading="lazy" alt="Spectral plot of healthy marsh against likely oiled vegetation"><figcaption>Healthy marsh against likely oiled vegetation: the near infrared plateau collapses.</figcaption></figure></div>
+</div></section>
+<section class="track bone" id="arcpy"><div class="wrap">
+<div class="head"><div><span class="num">A4</span><p class="kick">GIS Programming (GEOG 392), weekly labs</p><h2>Raster processing scripted in ArcPy</h2></div>
+<div><p class="intro">Weekly Python labs in GeoPandas and ArcPy, including custom toolboxes with renderers and progress bars. In this one I scripted a full Landsat 5 workflow: hillshade and slope from a DEM, a band composite, and NDVI with a colormap.</p><p class="pers"><b>Tools:</b> ArcPy, Spatial Analyst, Landsat, Python toolboxes</p></div></div>
+<div class="grid g3"><figure class="frame"><img src="img/ap-hillshade.jpg" width="740" height="560" loading="lazy" alt="Grayscale hillshade raster"><figcaption>Hillshade from the DEM.</figcaption></figure><figure class="frame"><img src="img/ap-composite.jpg" width="740" height="560" loading="lazy" alt="Landsat band composite raster"><figcaption>Landsat 5 band composite.</figcaption></figure><figure class="frame"><img src="img/ap-ndvi.jpg" width="740" height="560" loading="lazy" alt="NDVI raster with a green colormap"><figcaption>NDVI with a colormap.</figcaption></figure></div>
+</div></section>
+<section class="track denim" id="coursework"><div class="wrap">
+<div class="head"><div><p class="kick">Side B</p><h2>More from coursework</h2></div><div><p class="intro">Field survey, cartography, web maps and databases. Maps for these are on their way.</p></div></div>
+<div class="course"><article><span class="num sm">B1</span><h3>Misplaced bike survey</h3><p class="kick">GEOG 352, 2025</p><p>Team of 4. Collected GNSS points on mobile, then used ArcGIS Find Closest and Python to measure how far bikes sat from racks: 32 misplaced bikes, about 85 m (278 ft) away on average.</p></article><article><span class="num sm">B2</span><h3>RTK topo survey and drone mapping</h3><p class="kick">GEOG 352, 2025</p><p>Trimble RTK GNSS topographic survey turned into a contour map; UAS mission planning at 0.4 in/px with DroneDeploy and Pix4D orthomosaics.</p></article><article><span class="num sm">B3</span><h3>Industry and unemployment StoryMap</h3><p class="kick">GEOG 395, 2026</p><p>ArcGIS StoryMap with an interactive bivariate map of leading industry and unemployment by county (2019).</p></article><article><span class="num sm">B4</span><h3>Obesity and recreation web map</h3><p class="kick">GEOG 478, 2026</p><p>Team of 4. Leaflet map in HTML, CSS and JavaScript comparing state obesity (CDC BRFSS 2022) with recreational facilities per 100k people; r = −0.33.</p></article><article><span class="num sm">B5</span><h3>Injection wells and earthquakes</h3><p class="kick">GEOG 312, 2026</p><p>Team report. Spatially joined USGS earthquakes to Texas RRC Class II injection wells in ArcGIS Pro; Spearman, Poisson and negative binomial models, Mann-Kendall.</p></article><article><span class="num sm">B6</span><h3>Geodatabases in SQL Server</h3><p class="kick">GEOG 391, 2026</p><p>T-SQL tables, imports and joins in SSMS (for example Karnes County oil and gas permits), plus SQLite, MySQL and MongoDB.</p></article></div>
+<div class="grid g3" style="margin-top:26px"><div class="slot"><div><b>Slot: Contour map</b>RTK topo survey contour map (GEOG 352). Save as img/gnss-contours.jpg.</div></div><div class="slot"><div><b>Slot: Bike survey map</b>Veo misplaced bikes web map (GEOG 352). Save as img/veo-bikes.jpg.</div></div><div class="slot"><div><b>Slot: Drone orthomosaic</b>Pix4D or DroneDeploy orthomosaic (GEOG 352). Save as img/uas-ortho.jpg.</div></div><div class="slot"><div><b>Slot: StoryMap bivariate map</b>Screenshot plus a link to the live StoryMap (GEOG 395). Save as img/storymap.jpg.</div></div><div class="slot"><div><b>Slot: Best cartography layout</b>Valles Caldera, Texas storm surge or US migration flow (GEOG 395). Save as img/carto-1.jpg.</div></div><div class="slot"><div><b>Slot: Leaflet web map</b>The obesity and recreation map (GEOG 478). Save as img/leaflet-map.jpg.</div></div></div>
+</div></section>
+<section class="liner" id="liner"><div class="wrap"><div><p class="kick" style="color:var(--tan)">Liner notes</p><h2>Skills and tools</h2><p style="margin-top:14px">Everything here was used on real projects, not just listed.</p></div><div><p><b>Esri:</b> ArcGIS Pro, ArcGIS Online, Field Maps, Experience Builder, StoryMaps, Arcade, ArcPy</p><p><b>Code and data:</b> Python (Pandas, NumPy, GeoPandas, scikit-learn), SQL (T-SQL, SQL Server), R, JavaScript (Leaflet), HTML/CSS, Git</p><p><b>Imagery:</b> ENVI, multispectral analysis, NDVI and red-edge NDVI, supervised and unsupervised classification, georeferencing, orthorectification, thermal and radar</p><p><b>Field:</b> Trimble RTK GNSS, datums and coordinate systems, UAS mission planning, DroneDeploy, Pix4D</p></div></div></section>
+<footer id="contact"><div class="wrap"><div><h2>Let's talk</h2><p>Graduating May 2027 from Texas A&amp;M (GIST, minor in AI in Business). Looking for entry-level GIS, geospatial and remote sensing roles.</p></div>
+<ul><li>juliangomez0716@gmail.com</li><li><a href="https://www.linkedin.com/in/julian-d-gomez">linkedin.com/in/julian-d-gomez</a></li><li><a href="https://github.com/jdgomez-04">github.com/jdgomez-04</a></li></ul></div>
+<div class="wrap"><small>Recorded in College Station and Austin, Texas.</small></div></footer>
+</body></html>
